@@ -1,11 +1,6 @@
 ---
 
-<div align="center">
-
-**RUN APPAREL CMS v4.1.2** · Copyright © 2026 RUN APPAREL (PVT) LTD / Durus Industries (est. 1889)
-
-*100% B2B · Premium Sustainable Sportswear Manufacturing*
-
-[Wiki Home](./Home) · [Getting Started](./Getting-Started) · [Security Policy](./Security-Model) · [Report Issue](./Support)
-
-</div>
+<p align="center">
+  <b>RUN Remix v4.1.2</b> — An Open Source Project by <a href="https://wear-run.com"><b>RUN APPAREL (PVT) LTD</b></a> (Durus Industries, Est. 1889)<br>
+  <i>13 Km Daska Road, Sialkot, Punjab, Pakistan</i> • 100% B2B Sustainable Manufacturing
+</p>
